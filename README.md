@@ -1,3 +1,8 @@
+<!-- badges:begin -->
+![Top language](https://img.shields.io/github/languages/top/TheShadowNinjaGMD/remindersmenubar)
+[![Stars](https://img.shields.io/github/stars/TheShadowNinjaGMD/remindersmenubar?style=flat)](https://github.com/TheShadowNinjaGMD/remindersmenubar/stargazers)
+<!-- badges:end -->
+
 <div align="center">
   <img
     src="docs/images/reminders-icon.png"
@@ -98,3 +103,15 @@ Feel free to share, open issues and contribute to this project! :heart:
 
 This project is licensed under the terms of the GNU General Public License v3.0.  
 See [LICENSE](LICENSE) for details.
+
+<!-- more-projects:begin -->
+## Check Out My Other Projects
+
+| Project | Type |
+|---|---|
+| [SwiftNote](https://github.com/TheShadowNinjaGMD/SwiftNote) | macOS app |
+| [Timely.app](https://github.com/TheShadowNinjaGMD/Timely.app) | Web app |
+| [cobra-chess](https://github.com/TheShadowNinjaGMD/cobra-chess) | Chess tool |
+| [Focus-Shade](https://github.com/TheShadowNinjaGMD/Focus-Shade) | macOS app |
+| [All projects](https://theshadowninjagmd.github.io/) | Portfolio |
+<!-- more-projects:end -->
