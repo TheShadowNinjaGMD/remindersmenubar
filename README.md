@@ -99,6 +99,12 @@ Feel free to share, open issues and contribute to this project! :heart:
 
 [▶︎ Click here to learn how to add new languages :globe_with_meridians:](docs/adding-new-languages.md)
 
+<!-- credits:begin -->
+## Credits
+
+This repository is a modified copy of [DamascenoRafael/reminders-menubar](https://github.com/DamascenoRafael/reminders-menubar) and, like the original, is licensed under the GNU General Public License v3.0. Thanks to its author and contributors. The Homebrew cask `theshadowninjagmd/tap/remindersmenubar` installs this version and conflicts with the original `reminders-menubar` cask.
+<!-- credits:end -->
+
 ## License
 
 This project is licensed under the terms of the GNU General Public License v3.0.  
