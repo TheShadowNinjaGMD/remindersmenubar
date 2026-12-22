@@ -1,0 +1,30 @@
+# Remindersmenubar
+
+> An app to show reminders in the menubar of your Mac. ( Gets reminder data from apple reminders ).
+
+Remindersmenubar is a free, open-source macOS app written in Swift by TheShadowNinjaGMD.
+
+## Links
+
+- [Source code](https://github.com/TheShadowNinjaGMD/remindersmenubar): the repository, including the README and licence
+- [More projects by TheShadowNinjaGMD](https://theshadowninjagmd.github.io/): portfolio of apps, games and tools
+
+## Install
+
+```
+brew tap theshadowninjagmd/tap
+brew install --cask remindersmenubar
+```
+
+## Features
+
+- Menu bar popover: left click toggles an NSPopover, right click shows a context menu.
+- Apple Reminders sync via EventKit: reads/writes through the system reminder store; README names EKEventStore and iCloud sync.
+- Edit/complete: mark complete, edit due dates, priorities, recurrences, lists, tags.
+- Upcoming, search, filter: configurable upcoming interval, search across all reminders, filter by list and tag.
+- Menu bar customisation: icon, counter, or next-upcoming-reminder title; options to hide the counter when a preview shows and hide the icon when content shows.
+- Resizable popover: default 280x460, min 240x300, max 600x1000, clamped to screen.
+- Sorting options: due-date-on-top, flag/priority sorting, orders defaultOrder/newestFirst/oldestFirst (default order follows Apple's reminderOrdering).
+- Localisation: 19 languages listed (e.g. Brazilian Portuguese, Chinese Simplified/Traditional, Czech, Dutch, Filipino...).
+- OpenCore Legacy Patcher workaround doc: TCCPlus steps.
+- Updates: Sparkle and App Store update controllers exist (appcast.xml in tree).
